@@ -1,0 +1,11 @@
+﻿,count,unique,top,freq,mean,std,min,25%,50%,75%,max
+quote,10,10,“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.”,1,,,,,,,
+author,10,7,Albert Einstein,3,,,,,,,
+tags,10,10,change|deep-thoughts|thinking,1,,,,,,,
+source_page,10,1,demo,10,,,,,,,
+source_url,10,1,https://quotes.toscrape.com/ (illustrative sample; not live scrape),10,,,,,,,
+word_count,10.0,,,,16.7,4.900113377373131,9.0,14.5,16.0,19.0,26.0
+positive_word_count,10.0,,,,0.4,0.5163977794943223,0.0,0.0,0.0,1.0,1.0
+negative_word_count,10.0,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sentiment_score,10.0,,,,0.4,0.5163977794943223,0.0,0.0,0.0,1.0,1.0
+sentiment,10,2,Neutral,6,,,,,,,
